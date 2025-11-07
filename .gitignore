@@ -1,0 +1,21 @@
+# Maven build klasörü
+target/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# Logs
+*.log
+
+# OS özel dosyaları
+.DS_Store
+Thumbs.db
+
+# Java derleme çıktıları
+*.class
